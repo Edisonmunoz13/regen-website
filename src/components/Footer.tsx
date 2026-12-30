@@ -19,8 +19,13 @@ const socialLinks = [
 
 const productLinks: FooterLink[] = [
   {
-    label: "Download",
+    label: "Download for iOS",
     href: "https://apps.apple.com/us/app/regen-invest/id6758348303",
+    external: true,
+  },
+  {
+    label: "Download for Android",
+    href: "https://play.google.com/store/apps/details?id=com.regensavings.app",
     external: true,
   },
   {
