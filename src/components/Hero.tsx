@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { AppleLogo } from "./AppleLogo";
 import { DownloadIosButton } from "./DownloadIosButton";
+import { AndroidLogo } from "./AndroidLogo";
+import { DownloadAndroidButton } from "./DownloadAndroidButton";
 
 export function Hero() {
   return (
@@ -28,6 +30,13 @@ export function Hero() {
               <AppleLogo className="h-5 w-5" />
               Download for iOS
             </DownloadIosButton>
+            <DownloadAndroidButton
+              className="inline-flex items-center gap-2 rounded-full px-7 py-4 text-base font-semibold text-white transition-all hover:scale-105"
+              style={{ backgroundColor: "var(--regen-green)" }}
+            >
+              <AndroidLogo className="h-5 w-5" />
+              Download for Android
+            </DownloadAndroidButton>
             <Link
               href="/about#how"
               className="inline-flex items-center gap-2 rounded-full border border-zinc-800/80 bg-zinc-900/50 px-7 py-4 text-base font-semibold text-white transition-all hover:bg-zinc-900"
@@ -35,7 +44,6 @@ export function Hero() {
               See how it works
             </Link>
           </div>
-          <p className="mt-6 text-sm text-zinc-500">Coming soon to Android</p>
         </div>
       </div>
     </section>
